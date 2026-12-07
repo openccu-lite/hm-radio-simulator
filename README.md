@@ -560,6 +560,7 @@ dem zuletzt veröffentlichten Verlauf aufsetzt und keiner den Eintrag des andere
 - ☑️ **Fehler: `run-tests.sh` testet bei einem Zweig einen veralteten Stand:** Docker nimmt den zwischengespeicherten Klon, solange sich `BASE_REF` (etwa `main`) nicht ändert; der Zweig wird vor dem Bauen zu seinem Commit aufgelöst
 - ✅ **Upstream-Merges prüfen:** was in OpenCCU und OpenCCU-Base neu gemergt wurde und ob der Simulator oder die Tests dafür angepasst werden müssen
 - ✅ **Fehler: der Fuzz-Build scheitert seit OpenCCU-Base #294:** die neuen `generated-*-version.h` schreibt sonst CMake; `fuzz/build.sh` erzeugt sie jetzt genauso aus den `version.sh` der Komponenten
+- ☑️ **Fehler: `lgw-missing-at-start` gilt für den Fork noch als bekannt kaputt:** der Fork hat den Fix, die erwarteten Fehlschläge bleiben aus und der Lauf endet rot; der Eintrag soll für den Fork wie für upstream am Fix-Stand hängen
 
 ✅ erledigt · 🕵️ gebaut, in Prüfung · 🏗️ in Arbeit · 📥 eingereiht · ☑️ bereit zur Umsetzung · 🤷 noch zu klären · 💤 später
 

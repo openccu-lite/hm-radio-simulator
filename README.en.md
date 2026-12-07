@@ -451,6 +451,7 @@ coprocessor-state mutex that `improvedInit()` holds while it waits, so rfd gives
 | -     | bug: `run-tests.sh` tests a stale tree for a branch: docker reuses the cached clone as long as `BASE_REF` (e.g. `main`) does not change; resolve the branch to its commit before the build                                                                                                                                     | ready         |
 | -     | review the upstream merges in OpenCCU and OpenCCU-Base and adapt the simulator or the tests where needed                                                                                                                                                                                                                       | done          |
 | -     | bug: the fuzz build fails since OpenCCU-Base #294: CMake writes the new `generated-*-version.h`; `fuzz/build.sh` now generates them the same way from the components' `version.sh`                                                                                                                                             | done          |
+| -     | bug: `lgw-missing-at-start` still counts as known broken for the fork: the fork has the fix, the expected failures do not come and the run ends red; tie the entry to the fix for the fork as for upstream                                                                                                                     | ready         |
 
 ## Credits and licences
 
